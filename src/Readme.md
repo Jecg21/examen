@@ -34,3 +34,5 @@ ENVIRONMENT=development
 ```bash
 python src/clima.py
 ```
+instalacion
+la
