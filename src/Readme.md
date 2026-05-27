@@ -35,4 +35,4 @@ ENVIRONMENT=development
 python src/clima.py
 ```
 instalacion
-la
+la buena
